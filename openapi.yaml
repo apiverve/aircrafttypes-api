@@ -52,7 +52,10 @@ paths:
           schema:
             type: string
           required: false
-          description: Model name or part of it, for example 737, A320 or Citation
+          description: >-
+            Model name or part of it, for example 737, A320 or Citation.
+            Marketing names such as E175, A321XLR and 737 MAX 8 resolve to their
+            ICAO type
           example: '737'
         - name: engineType
           in: query
