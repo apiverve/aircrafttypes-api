@@ -51,7 +51,7 @@ final _formatPatterns = {
 /// Parameters:
 /// * [icao] - ICAO aircraft type designator, for example B738, A20N or C172. When given, the other search parameters are ignored [maxLength: 4]
 /// * [manufacturer] - Manufacturer name or part of it, for example Boeing, Airbus or Cessna [maxLength: 60]
-/// * [model] - Model name or part of it, for example 737, A320 or Citation [maxLength: 60]
+/// * [model] - Model name or part of it, for example 737, A320 or Citation. Marketing names such as E175, A321XLR and 737 MAX 8 resolve to their ICAO type [maxLength: 60]
 /// * [engineType] - Only types with this engine class
 /// * [wakeCategory] - Only types in this ICAO wake turbulence category
 /// * [engines] - Only types with this number of engines [min: 1, max: 8]
