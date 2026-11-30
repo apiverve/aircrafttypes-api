@@ -1,7 +1,7 @@
 {
     "name": "apiverve/aircrafttypes",
     "description": "Aircraft Types returns the physical and operational characteristics of an aircraft type from its ICAO designator, such as B738 or A320, or by searching manufacturer and model. Each type comes with wingspan, length, tail height, maximum takeoff and landing weight, approach speed and category, airplane design group, ICAO wake turbulence category and FAA weight class, with metric conversions. Paid plans add airport planning geometry, RECAT wake categories and US registration and traffic counts.",
-    "version": "1.2.6",
+    "version": "1.2.7",
     "type": "library",
     "license": "MIT",
     "authors": [
