@@ -23,7 +23,7 @@ namespace APIVerve.API.AircraftTypes
         public string Manufacturer { get; set; }
 
         /// <summary>
-        /// Model name or part of it, for example 737, A320 or Citation
+        /// Model name or part of it, for example 737, A320 or Citation. Marketing names such as E175, A321XLR and 737 MAX 8 resolve to their ICAO type
         /// </summary>
         [JsonProperty("model")]
         public string Model { get; set; }
