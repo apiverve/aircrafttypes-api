@@ -47,7 +47,7 @@ namespace APIVerve.API.AircraftTypes
         public int? Engines { get; set; }
 
         /// <summary>
-        /// Maximum number of types to return, 1-50
+        /// Maximum number of types to return, 1-50; free plans get up to 5
         /// </summary>
         [JsonProperty("limit")]
         public int? Limit { get; set; }
