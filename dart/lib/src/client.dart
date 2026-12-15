@@ -55,7 +55,7 @@ final _formatPatterns = {
 /// * [engineType] - Only types with this engine class
 /// * [wakeCategory] - Only types in this ICAO wake turbulence category
 /// * [engines] - Only types with this number of engines [min: 1, max: 8]
-/// * [limit] - Maximum number of types to return, 1-50 [min: 1, max: 50]
+/// * [limit] - Maximum number of types to return, 1-50; free plans get up to 5 [min: 1, max: 50]
 class AircrafttypesClient {
   final String apiKey;
   final String baseUrl;
